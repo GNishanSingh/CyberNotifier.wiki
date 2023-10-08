@@ -23,7 +23,8 @@ For adding blog feeds in cybernotifier. Please follow the below steps:
  > - **Name** = You can provide any name of your choice. This is only for your reference.
  > - **URL**  = Here, we need to provide RSS Feed url. You can find that easy on blog sites, look for 
 ![image](https://github.com/GNishanSingh/CyberNotifier/assets/97340921/b5f0ae20-2135-4dd5-b1a8-953cef6d363a) and click on it. It will provide you RSS url.
-5. After providing details, click on save. Now this add the feeds in your monitoring list and on new article published by source. It will provide toast notification.
+5. After providing details, click on save. Now this add the feeds in your monitoring list and on new article published by source. It will provide toast notification.  
+![image](https://github.com/GNishanSingh/CyberNotifier/assets/97340921/05cf6ead-936c-4ccb-b6cc-ad9a1389e645)
 ### Delete Feeds
 For removing feeds from list, please select the feed and click on delete button.  
 ![image](https://github.com/GNishanSingh/CyberNotifier/assets/97340921/28d1ec10-0395-41e5-bdc7-937b2f9c0400)
